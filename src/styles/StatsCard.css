@@ -1,0 +1,25 @@
+.stats-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.stats-icon {
+  font-size: 2rem;
+}
+
+.stats-info h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.stats-info p {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 2px;
+}
